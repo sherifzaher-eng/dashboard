@@ -2,7 +2,7 @@
 
 Interactive Streamlit + Plotly dashboard for an Egyptian multi-branch retailer (BIDM – Section 5, Assignment 3).
 
-**🔗 Live app:** `<PASTE YOUR STREAMLIT CLOUD URL HERE>`
+**🔗 Live app:https://dashboard-y75appaqv9ibfzrgkcewwc.streamlit.app/
 
 ![Dashboard overview](docs/screenshot-overview.png)
 ![Drill-down](docs/screenshot-drilldown.png)
